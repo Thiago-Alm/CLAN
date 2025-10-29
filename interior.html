@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interior - CLAN</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&family=Bungee&display=swap"
+        rel="stylesheet">
+    <link rel="shortcut icon" href="favicon_io/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="favicon_io/site.webmanifest">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- RESET --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Fredoka", sans-serif;
+            background-color: #000;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* --- ANIMACIÓN DE ENTRADA --- */
+        .page-transition {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #C4CF2C;
+            z-index: 9999;
+            transform: translateY(100%);
+            transition: transform 0.8s ease-in-out;
+        }
+
+        .page-transition.active {
+            transform: translateY(0);
+        }
+
+        /* --- HERO --- */
+        .hero {
+            background-color: #111;
+            text-align: center;
+            padding: 6rem 2rem 3rem;
+            border-bottom: 2px solid #C4CF2C;
+        }
+
+        .hero h1 {
+            font-family: "Fredoka", sans-serif;
+            font-size: clamp(2rem, 5vw, 3rem);
+            color: #C4CF2C;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            color: #dcdcdc;
+            line-height: 1.7;
+        }
+
+        /* --- GALERÍA 3x3 RESPONSIVE --- */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 2fr);
+            gap: 1.5rem;
+            padding: 4rem 3rem;
+            justify-items: center;
+            align-items: center;
+        }
+
+        .gallery img {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 12px;
+            transition: transform 0.4s ease, filter 0.3s ease;
+            object-fit: cover;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+            filter: brightness(0.85);
+        }
+
+        /* --- BOTÓN VOLVER --- */
+        .volver {
+            display: inline-block;
+            margin: 2rem auto 4rem;
+            background: transparent;
+            border: 2px solid #C4CF2C;
+            color: #C4CF2C;
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-family: "Bungee", sans-serif;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+        }
+
+        .volver:hover {
+            background: #C4CF2C;
+            color: #000;
+        }
+
+        /* --- FOOTER --- */
+        .footer {
+            background-color: #000;
+            color: #fff;
+            padding: 2.5rem 2rem 1.5rem;
+            font-family: "Fredoka", sans-serif;
+            text-align: center;
+            border-top: 2px solid #cfcc2c;
+        }
+
+        .footer__top {
+            margin-bottom: 1rem;
+        }
+
+        .footer__dev {
+            font-size: 1rem;
+            color: #fff;
+        }
+
+        .footer__dev a {
+            color: #fff306;
+            font-style: italic;
+            text-decoration: underline;
+            transition: color 0.3s ease;
+        }
+
+        .footer__dev a:hover {
+            color: #fff;
+        }
+
+        .footer__bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            padding-top: 1rem;
+            font-size: 0.95rem;
+        }
+
+        .footer__left {
+            text-align: left;
+            flex: 1;
+            min-width: 150px;
+        }
+
+        .footer__center {
+            text-align: center;
+            flex: 1;
+            min-width: 150px;
+        }
+
+        .footer__center a {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer__center a:hover {
+            color: #C4CF2C;
+        }
+
+        .footer__right {
+            text-align: right;
+            flex: 1;
+            min-width: 150px;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 900px) {
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+                padding: 3rem 2rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .gallery {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+                padding: 2rem;
+            }
+
+            .footer__bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer__left,
+            .footer__center,
+            .footer__right {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page-transition"></div>
+
+    <section class="hero">
+        <h1>INTERIOR</h1>
+        <p>
+            Los carteles interior se instalan dentro del área urbana, en avenidas y arterias de alto tránsito vehicular
+            y peatonal. Su formato y ubicación estratégica permiten una comunicación constante y directa con el público,
+            alcanzando tanto a conductores como a peatones. Gracias a su visibilidad y frecuencia de exposición, son
+            ideales para campañas que buscan reforzar presencia de marca, lanzar productos o mantener recordación en
+            zonas clave de la ciudad.
+        </p>
+    </section>
+
+    <section class="gallery">
+        <img src="img/interior/e1.jpg" alt="Cartel Interior 1">
+        <img src="img/interior/e2.jpg" alt="Cartel Interior 2">
+        <img src="img/interior/e3.jpg" alt="Cartel Interior 3">
+        <img src="img/interior/e4.jpg" alt="Cartel Interior 4">
+    </section>
+
+    <div style="text-align:center;">
+        <a href="index.html#categorias" class="volver">Volver</a>
+    </div>
+
+    <footer class="footer">
+        <div class="footer__top">
+            <p class="footer__dev">
+                Desarrollado por <a href="https://www.linkedin.com/in/thiago-almeida-865744334"
+                    target="_blank">Almeida</a>
+            </p>
+        </div>
+
+        <div class="footer__bottom">
+            <p class="footer__left">© Clan S.A 2025</p>
+            <p class="footer__center">
+                <a href="mailto:info@clan.com.ar">info@clan.com.ar</a>
+            </p>
+            <p class="footer__right">Av. Leandro N. Alem 639 · 4to piso</p>
+        </div>
+    </footer>
+    <!-- ZOOM DE IMÁGENES -->
+    <style>
+        .image-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            visibility: hidden;
+            opacity: 0;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+
+        .image-overlay.active {
+            visibility: visible;
+            opacity: 1;
+        }
+
+        .image-overlay img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+
+        .close-overlay {
+            position: absolute;
+            top: 30px;
+            right: 40px;
+            font-size: 2rem;
+            color: #fff;
+            cursor: pointer;
+            user-select: none;
+            font-family: "Bungee", sans-serif;
+        }
+    </style>
+
+    <div class="image-overlay" id="imageOverlay">
+        <span class="close-overlay" id="closeOverlay">✕</span>
+        <img src="" alt="Imagen ampliada">
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const overlay = document.getElementById("imageOverlay");
+            const overlayImg = overlay.querySelector("img");
+            const closeBtn = document.getElementById("closeOverlay");
+
+            document.querySelectorAll(".gallery img").forEach(img => {
+                img.addEventListener("click", () => {
+                    overlayImg.src = img.src;
+                    overlay.classList.add("active");
+                });
+            });
+
+            const closeOverlay = () => overlay.classList.remove("active");
+            overlay.addEventListener("click", e => {
+                if (e.target === overlay || e.target === closeBtn) closeOverlay();
+            });
+        });
+    </script>
+    <script>
+        (function () {
+            const t = document.querySelector(".page-transition");
+            if (!t) return;
+
+            // Asegurarse de que siempre arranque oculta
+            const hideTransition = () => {
+                t.classList.remove("active");
+                t.style.transform = "translateY(100%)";
+            };
+
+            // Cuando se carga la página
+            window.addEventListener("load", hideTransition);
+
+            // Cuando se vuelve desde caché o historial
+            window.addEventListener("pageshow", hideTransition);
+
+            // Antes de salir, para evitar que Safari la guarde activa
+            window.addEventListener("pagehide", hideTransition);
+
+            // En cualquier navegación hacia atrás/adelante
+            window.addEventListener("popstate", hideTransition);
+
+            // Por si el usuario recarga
+            window.addEventListener("beforeunload", hideTransition);
+        })();
+    </script>
+
+
+
+</body>
+
+</html>

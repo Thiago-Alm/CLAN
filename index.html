@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CLAN</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="shortcut icon" href="favicon_io/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+  <link rel="manifest" href="favicon_io/site.webmanifest">
+
+
+
+</head>
+
+<body>
+  <section class="hero">
+    <video autoplay muted loop playsinline class="hero__video">
+      <source src="video/portada.mp4" type="video/mp4">
+      Tu navegador no soporta video HTML5.
+    </video>
+
+    <div class="hero__content">
+      <img src="img/logo.png" alt="Logo" class="hero__image">
+      <h1 class="hero__phrase">POSICIONES QUE POSICIONAN</h1>
+      <a href="#about" class="hero__button">Mas informacion</a>
+    </div>
+  </section>
+
+
+
+  <section id="about" class="about">
+    <div class="about__container">
+      <h2 class="about__title">¿Quiénes somos?</h2>
+      <p class="about__text">
+        Somos una empresa con más de 50 años de trayectoria en el mercado publicitario.
+        La experiencia y la calidad nos distinguen, respaldando cada proyecto con un
+        compromiso constante hacia la excelencia. Aportamos valor a la imagen de nuestros
+        clientes mediante dispositivos estratégicamente ubicados, que potencian su
+        visibilidad y posicionamiento en todo el país.
+      </p>
+    </div>
+  </section>
+
+  <section class="contador">
+    <div class="contador__card">
+      <div class="contador__box">
+        <span id="counter">0</span><span id="plus">+</span>
+      </div>
+      <div class="contador__text">
+        más de 200 dispositivos a nivel nacional
+      </div>
+    </div>
+  </section>
+  <section id="categorias" class="categorias">
+    <h2 class="categorias__title">PRODUCTOS</h2>
+    <div class="categorias__grid">
+      <a href="7x7.html" class="categoria__card">
+        <div class="card__img" style="background-image: url('img/7x7/71.jpeg');"></div>
+        <h3 class="card__title">7x7</h3>
+      </a>
+
+      <a href="columna.html" class="categoria__card">
+        <div class="card__img" style="background-image: url('img/columna/c1.jpg');"></div>
+        <h3 class="card__title">Columnas</h3>
+      </a>
+
+      <a href="espectaculares.html" class="categoria__card">
+        <div class="card__img" style="background-image: url('img/espectaculares/e1.jpg');"></div>
+        <h3 class="card__title">Espectaculares</h3>
+      </a>
+
+      <a href="interior.html" class="categoria__card">
+        <div class="card__img" style="background-image: url('img/interior/e1.jpg');"></div>
+        <h3 class="card__title">Interior</h3>
+      </a>
+
+      <a href="medianeras.html" class="categoria__card">
+        <div class="card__img" style="background-image: url('img/medianera/m1.jpg');"></div>
+        <h3 class="card__title">Medianeras</h3>
+      </a>
+
+      <a href="ruta.html" class="categoria__card">
+        <div class="card__img" style="background-image: url('img/ruta/r1.jpg');"></div>
+        <h3 class="card__title">Rutero</h3>
+      </a>
+    </div>
+  </section>
+
+
+  <section class="carousel-section">
+    <h2 class="carousel__title">NUESTROS CLIENTES</h2>
+    <div class="carousel">
+      <div class="slides">
+        <!-- 15 logos -->
+        <div class="slide"><img src="img/Clientes/logo1.png" alt="Logo 1"></div>
+        <div class="slide"><img src="img/Clientes/logo2.png" alt="Logo 2"></div>
+        <div class="slide"><img src="img/Clientes/logo3.png" alt="Logo 3"></div>
+        <div class="slide"><img src="img/Clientes/logo4.png" alt="Logo 4"></div>
+        <div class="slide"><img src="img/Clientes/logo5.png" alt="Logo 5"></div>
+        <div class="slide"><img src="img/Clientes/logo6.png" alt="Logo 6"></div>
+        <div class="slide"><img src="img/Clientes/logo7.png" alt="Logo 7"></div>
+        <div class="slide"><img src="img/Clientes/logo8.png" alt="Logo 8"></div>
+        <div class="slide"><img src="img/Clientes/logo9.png" alt="Logo 9"></div>
+        <div class="slide"><img src="img/Clientes/logo10.png" alt="Logo 10"></div>
+        <div class="slide"><img src="img/Clientes/logo11.png" alt="Logo 11"></div>
+        <div class="slide"><img src="img/Clientes/logo12.png" alt="Logo 12"></div>
+        <div class="slide"><img src="img/Clientes/logo13.png" alt="Logo 13"></div>
+        <div class="slide"><img src="img/Clientes/logo14.png" alt="Logo 14"></div>
+        <div class="slide"><img src="img/Clientes/logo15.png" alt="Logo 15"></div>
+      </div>
+    </div>
+  </section>
+  <section id="contacto" class="contacto">
+    <h2 class="contacto__title">CONTACTO</h2>
+
+    <form action="https://formspree.io/f/movwalnz" method="POST" class="contacto__form">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nombre">Nombre <span>*</span></label>
+          <input type="text" id="nombre" name="nombre" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email <span>*</span></label>
+          <input type="email" id="email" name="email" required>
+        </div>
+      </div>
+
+      <div class="form-group full">
+        <label for="mensaje">Mensaje <span>*</span></label>
+        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+      </div>
+
+      <button type="submit" class="contacto__button">Enviar</button>
+      <p class="contacto__status" id="form-status"></p>
+    </form>
+  </section>
+  <section id="ajax-container"></section>
+  <footer class="footer">
+    <div class="footer__top">
+      <p class="footer__dev">
+        Desarrollado por <a href="https://www.linkedin.com/in/thiago-almeida-865744334" target="_blank">Almeida</a>
+      </p>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__left">© Clan S.A 2025</p>
+      <p class="footer__center">
+        <a href="mailto:info@clan.com.ar">info@clan.com.ar</a>
+      </p>
+      <p class="footer__right">Av. Leandro N. Alem 639 · 4to piso</p>
+    </div>
+  </footer>
+  <!--COOKIES-->
+  <section id="cookie-consent" class="cookie-consent hidden">
+    <div class="cookie-consent__overlay"></div>
+
+    <section class="cookie-consent__box">
+      <h2>¡Bienvenido!</h2>
+      <p>
+        Para ofrecerte la mejor experiencia y activar el contenido multimedia,
+        necesitamos tu consentimiento.
+      </p>
+      <button id="accept-cookies" class="cookie-consent__button">Aceptar</button>
+    </section>
+  </section>
+
+
+
+
+  <script>
+    window.addEventListener("load", () => {
+      const slidesContainer = document.querySelector(".slides");
+      slidesContainer.innerHTML += slidesContainer.innerHTML;
+      const totalWidth = slidesContainer.scrollWidth / 2;
+      let currentX = 0;
+      const speed = 2;
+
+      function animate() {
+        currentX -= speed;
+        if (currentX <= -totalWidth) currentX = 0;
+        slidesContainer.style.transform = `translateX(${currentX}px)`;
+        requestAnimationFrame(animate);
+      }
+
+      animate();
+    });
+  </script>
+  <script>
+    (function () {
+      var btn = document.querySelector('.hero__button');
+      var target = document.getElementById('about');
+      if (!btn || !target) return;
+
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        var top = target.getBoundingClientRect().top + window.pageYOffset;
+        window.scrollTo({ top: top, behavior: 'smooth' });
+      });
+    })();
+  </script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const counter = document.getElementById("counter");
+      const plus = document.getElementById("plus");
+      if (!counter) return;
+
+      let started = false;
+      const targetValue = 200;
+      const durationSec = 2.5;
+
+      const io = new IntersectionObserver((entries) => {
+        if (!entries[0].isIntersecting || started) return;
+        started = true;
+
+        const obj = { val: 0 };
+
+        gsap.to(obj, {
+          val: targetValue,
+          duration: durationSec,
+          ease: "power2.out",
+          onUpdate() {
+            counter.textContent = Math.floor(obj.val);
+          },
+          onComplete() {
+            counter.textContent = targetValue;
+            //"+"
+            gsap.to(plus, {
+              opacity: 1,
+              scale: 1,
+              duration: 0.6,
+              ease: "back.out(2)"
+            });
+          }
+        });
+
+        io.unobserve(counter);
+      }, { threshold: 0.3 });
+
+      io.observe(counter);
+    });
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const form = document.querySelector(".contacto__form");
+      const status = document.getElementById("form-status");
+
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        status.textContent = "Enviando mensaje...";
+        status.style.display = "block";
+
+        try {
+          const response = await fetch(form.action, {
+            method: "POST",
+            body: new FormData(form),
+            headers: { 'Accept': 'application/json' }
+          });
+
+          if (response.ok) {
+            status.textContent = "Tu mensaje se ha enviado correctamente.";
+            status.style.color = "#C4CF2C";
+            form.reset();
+          } else {
+            status.textContent = "❌ Ocurrió un error al enviar el mensaje.";
+            status.style.color = "#ff4d4d";
+          }
+        } catch (error) {
+          status.textContent = "❌ Error de conexión. Intenta nuevamente.";
+          status.style.color = "#ff4d4d";
+        }
+
+        // Oculta mensaje
+        setTimeout(() => {
+          status.style.display = "none";
+        }, 5000);
+      });
+    });
+  </script>
+  <!-- TRANSICIÓN ENTRE PÁGINAS-->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const links = document.querySelectorAll(".categoria__card");
+
+      // Crear la capa verde una sola vez
+      const transition = document.createElement("div");
+      transition.classList.add("page-transition");
+      document.body.appendChild(transition);
+
+      // Detectar clics en las categorías
+      links.forEach(link => {
+        link.addEventListener("click", e => {
+          e.preventDefault();
+          const href = link.getAttribute("href");
+
+          // Activa la animación verde
+          transition.classList.add("active");
+
+          // Espera a que termine la animación antes de redirigir
+          setTimeout(() => {
+            window.location.href = href;
+          }, 800); // mismo tiempo que la animación CSS
+        });
+      });
+    });
+  </script>
+  <script>
+    //Fuerza a que la transición se reinicie incluso al volver desde el caché (Safari o Chrome)
+    window.addEventListener("pageshow", (event) => {
+      const t = document.querySelector(".page-transition");
+      if (!t) return;
+
+      // Si la página fue restaurada desde el BFCache
+      if (event.persisted || performance.getEntriesByType("navigation")[0]?.type === "back_forward") {
+        t.classList.remove("active");
+        t.style.transform = "translateY(100%)";
+
+        //animación de entrada
+        setTimeout(() => {
+          t.classList.add("active");
+          setTimeout(() => {
+            t.classList.remove("active");
+            t.style.transform = "translateY(100%)";
+          }, 700);
+        }, 50);
+      }
+    });
+  </script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const popup = document.getElementById("cookie-consent");
+      const acceptBtn = document.getElementById("accept-cookies");
+      const video = document.querySelector(".hero__video");
+
+      const consentGiven = localStorage.getItem("cookiesAccepted");
+
+      // Si el usuario no aceptó, mostrar el aviso
+      if (!consentGiven) {
+        popup.classList.remove("hidden");
+      } else {
+        // Si ya aceptó, intentar reproducir el video
+        if (video && video.paused) video.play().catch(() => { });
+      }
+
+      acceptBtn.addEventListener("click", () => {
+        localStorage.setItem("cookiesAccepted", "true");
+        popup.classList.add("hidden");
+
+        // Iniciar el video tras interacción
+        if (video) video.play().catch(() => { });
+      });
+    });
+  </script>
+  <script>
+    // Apagar transición si vuelvo con la flecha (bfcache)
+    window.addEventListener('pageshow', function (e) {
+      var t = document.querySelector('.page-transition');
+      if (!t) return;
+      // Si venimos del historial (persisted) o siempre por las dudas:
+      t.classList.remove('active');
+      t.style.transform = 'translateY(100%)';
+    });
+
+    // Antes de irme, aseguro estado "apagado" para lo que cachee Safari
+    window.addEventListener('pagehide', function () {
+      var t = document.querySelector('.page-transition');
+      if (!t) return;
+      t.classList.remove('active');
+      t.style.transform = 'translateY(100%)';
+    });
+  </script>
+
+</body>
+
+</html>
